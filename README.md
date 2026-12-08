@@ -2,7 +2,7 @@
 
 Cities and customers use this page to see how good the data of each mobility operator is. Vianova checks the data every day and shows the result for each operator and feed type, so that you can decide how much you can trust it.
 
-**Last updated:** 2026-12-07 (UTC)
+**Last updated:** 2026-12-08 (UTC)
 
 To search, filter and sort the table, open the [interactive page](https://vianova-io.github.io/sli_feeds/).
 
@@ -23,29 +23,29 @@ The levels and the time window of each indicator are in the sections below the t
 
 | Operator | Type | Telemetry | Trip distance | Incidents (90 days) | Reactivity | Uptime | Freshness |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Atom | MDS | 🟢 12 /min | 🟢 1.25 | 🟢 0 | – | 🟢 99.0 % | – |
-| Bird | MDS | 🟢 7 /min | 🟢 1.30 | 🔴 7 | 🟠 89 h (2–741 h) | 🔴 95.6 % (89.0–100.0 %) | 🔴 117 s (18–152 s) |
-| Bolt | MDS | 🟢 9 /min (1–15 /min) | 🟢 1.23 (1.19–1.26) | 🟠 2 | 🟢 36 h (1–8657 h) | 🟢 100.0 % | 🟠 27 s (3–89 s) |
-| Cooltra | MDS | 🔴 1 /min | 🟢 1.58 | 🟢 0 | 🟢 36 h | 🟢 100.0 % | 🟠 59 s |
-| Dott | MDS | 🟢 6 /min (4–14 /min) | 🟢 1.35 (1.25–1.63) | 🟢 0 | 🟢 12 h (1–974 h) | 🟠 97.0 % (73.0–100.0 %) | – |
-| Edog | MDS | 🔴 1 /min | 🔴 0.99 | 🔴 10 | 🟢 1 h | 🟠 98.0 % | – |
-| Hopp | MDS | 🔴 1 /min | 🟢 1.17 (1.10–1.22) | 🟠 2 | 🟠 88 h | 🟢 100.0 % | – |
-| Hopp | GBFS | n/a | n/a | 🔴 39 | – | 🟢 100.0 % | n/a |
-| Lime | MDS | 🔴 2 /min (2–5 /min) | 🟢 1.22 (1.11–2.21) | 🟢 0 | 🔴 306 h (1–14443 h) | 🟢 99.8 % (96.0–100.0 %) | – |
+| Atom | MDS | 🟢 12 /min | 🟢 1.24 | 🟢 0 | – | 🟢 99.0 % | – |
+| Bird | MDS | 🟢 7 /min | 🟢 1.33 | 🔴 7 | 🟠 89 h (2–741 h) | 🔴 95.6 % (89.0–100.0 %) | 🔴 119 s (16–150 s) |
+| Bolt | MDS | 🟢 9 /min (1–16 /min) | 🟢 1.23 (1.20–1.27) | 🟠 2 | 🟢 36 h (1–8657 h) | 🟢 100.0 % | 🟠 28 s (3–90 s) |
+| Cooltra | MDS | 🔴 1 /min | 🟢 1.56 | 🟢 0 | 🟢 36 h | 🟢 100.0 % | 🟠 58 s |
+| Dott | MDS | 🟢 6 /min (4–14 /min) | 🟢 1.34 (1.25–1.64) | 🟢 0 | 🟢 12 h (1–974 h) | 🟠 97.0 % (73.0–100.0 %) | – |
+| Edog | MDS | 🔴 1 /min | 🔴 1.01 | 🔴 10 | 🟢 1 h | 🟠 98.0 % | – |
+| Hopp | MDS | 🔴 1 /min | 🟢 1.17 (1.09–1.23) | 🟠 2 | 🟠 88 h | 🟢 100.0 % | – |
+| Hopp | GBFS | n/a | n/a | 🔴 38 | – | 🟢 100.0 % | n/a |
+| Lime | MDS | 🔴 2 /min (2–4 /min) | 🟢 1.21 (1.11–2.11) | 🟢 0 | 🔴 306 h (1–14443 h) | 🟢 99.8 % (96.0–100.0 %) | – |
 | moby | GBFS | n/a | n/a | 🟢 0 | – | 🟢 100.0 % | n/a |
 | nextbike | GBFS | n/a | n/a | 🔴 121 | – | 🟢 99.9 % (99.0–100.0 %) | n/a |
 | Pick_e_bike | GBFS | n/a | n/a | 🟢 0 | – | 🟢 100.0 % | n/a |
 | Pikyrent | GBFS | n/a | n/a | 🔴 10 | – | 🔴 75.0 % | n/a |
-| Pony | MDS | 🔴 1 /min | 🟢 1.42 | 🟢 0 | 🔴 750 h | 🔴 75.5 % | – |
-| Poppy | GBFS | n/a | n/a | 🔴 17 | – | 🔴 95.0 % | n/a |
+| Pony | MDS | 🔴 1 /min | 🟢 1.43 | 🟢 0 | 🔴 750 h | 🔴 76.0 % | – |
+| Poppy | GBFS | n/a | n/a | 🔴 20 | – | 🔴 95.0 % | n/a |
 | Publibike | GBFS | n/a | n/a | 🔴 59 | 🔴 429 h | 🟢 100.0 % | n/a |
-| RideMovi | MDS | 🟠 4 /min (4–5 /min) | 🔴 0.00 | 🟢 0 | – | 🟢 99.3 % (98.0–100.0 %) | 🟠 45 s (20–79 s) |
-| Ryde | MDS | 🔴 2 /min (2–4 /min) | 🟢 1.31 (1.27–1.36) | 🟠 2 | 🟢 50 h (13–275 h) | 🟢 99.8 % (99.0–100.0 %) | 🟠 42 s (11–116 s) |
-| Velospot | GBFS | n/a | n/a | 🔴 77 | – | 🟢 100.0 % | n/a |
-| Voi | MDS | 🔴 1 /min (1–2 /min) | 🟢 1.30 (1.00–1.39) | 🟢 0 | 🟠 95 h (1–1775 h) | 🟢 99.8 % (97.0–100.0 %) | 🟠 23 s (12–34 s) |
-| Yego | MDS | 🟠 3 /min | 🟢 1.65 | 🔴 4 | 🟢 27 h | 🔴 76.0 % | – |
-| Zeus | MDS | – | – | 🔴 150 | 🔴 480 h | 🟢 100.0 % | 🔴 129 s |
-| Zisch | MDS | – | – | 🔴 8 | – | 🟢 99.0 % | 🔴 139 s |
+| RideMovi | MDS | 🟢 5 /min (4–5 /min) | 🔴 0.00 | 🟢 0 | – | 🟢 99.3 % (98.0–100.0 %) | 🟠 45 s (20–81 s) |
+| Ryde | MDS | 🔴 2 /min (2–4 /min) | 🟢 1.31 (1.27–1.35) | 🟠 2 | 🟢 50 h (13–275 h) | 🟢 99.8 % (99.0–100.0 %) | 🟠 43 s (10–140 s) |
+| Velospot | GBFS | n/a | n/a | 🔴 81 | – | 🟢 100.0 % | n/a |
+| Voi | MDS | 🔴 1 /min (1–2 /min) | 🟢 1.29 (1.00–1.39) | 🟢 0 | 🟠 95 h (1–1775 h) | 🟢 99.8 % (96.0–100.0 %) | 🟠 23 s (13–35 s) |
+| Yego | MDS | 🟠 3 /min | 🟢 1.65 | 🔴 4 | 🟢 27 h | 🔴 75.0 % | – |
+| Zeus | MDS | 🟢 6 /min | – | 🔴 150 | 🔴 480 h | 🟢 100.0 % | 🔴 126 s |
+| Zisch | MDS | – | – | 🔴 8 | – | 🟢 99.0 % | 🔴 142 s |
 
 ## No recent data
 
