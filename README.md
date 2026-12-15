@@ -2,7 +2,7 @@
 
 Cities and customers use this page to see how good the data of each mobility operator is. Vianova checks the data every day and shows the result for each operator and feed type, so that you can decide how much you can trust it.
 
-**Last updated:** 2026-12-14 (UTC)
+**Last updated:** 2026-12-15 (UTC)
 
 To search, filter and sort the table, open the [interactive page](https://vianova-io.github.io/sli_feeds/).
 
@@ -23,33 +23,34 @@ The levels and the time window of each indicator are in the sections below the t
 
 | Operator | Type | Telemetry | Trip distance | Incidents (90 days) | Reactivity | Uptime | Freshness |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Atom | MDS | 🟢 12 /min | 🟢 1.24 | 🟢 0 | – | 🟢 99.0 % | – |
-| Bolt | MDS | 🟢 9 /min (1–15 /min) | 🟢 1.24 (1.21–1.28) | 🔴 4 | 🟢 36 h (1–8657 h) | 🟢 100.0 % | 🟠 33 s (3–95 s) |
-| Cooltra | MDS | 🔴 1 /min | 🟢 1.57 | 🟢 0 | 🟢 36 h | 🟢 100.0 % | 🔴 60 s |
-| Dott | MDS | 🟢 6 /min (4–14 /min) | 🟢 1.34 (1.25–1.95) | 🟢 0 | 🟢 12 h (1–974 h) | 🟠 97.4 % (73.0–100.0 %) | – |
+| Atom | MDS | 🟢 12 /min | 🟢 1.24 | 🟢 0 | – | 🟠 98.0 % | – |
+| Bolt | MDS | 🟢 9 /min (1–15 /min) | 🟢 1.24 (1.20–1.27) | 🔴 4 | 🟢 36 h (1–8657 h) | 🟢 100.0 % | 🟠 34 s (4–96 s) |
+| Cooltra | MDS | 🔴 1 /min | 🟢 1.59 | 🟢 0 | 🟢 36 h | 🟢 100.0 % | 🔴 61 s |
+| Dott | MDS | 🟢 6 /min (4–14 /min) | 🟢 1.34 (1.25–1.99) | 🟢 0 | 🟢 12 h (1–974 h) | 🟠 97.4 % (73.0–100.0 %) | – |
 | Edog | MDS | 🔴 1 /min | 🔴 1.00 | 🟠 2 | 🟢 1 h | 🟠 98.0 % | – |
-| Hopp | MDS | 🔴 1 /min | 🟢 1.19 | 🟠 2 | 🟠 88 h | 🟢 100.0 % | – |
+| Hopp | MDS | 🔴 1 /min | 🟢 1.22 | 🟠 2 | 🟠 88 h | 🟢 100.0 % | – |
 | Hopp | GBFS | n/a | n/a | 🔴 35 | – | 🟢 100.0 % | n/a |
-| Lime | MDS | 🔴 2 /min (2–5 /min) | 🟢 1.27 (1.13–3.19) | 🟢 0 | 🔴 306 h (1–14443 h) | 🟢 99.8 % (96.0–100.0 %) | – |
+| Lime | MDS | 🔴 2 /min (2–4 /min) | 🟢 1.22 (1.12–2.20) | 🟢 0 | 🔴 306 h (1–14443 h) | 🟢 99.8 % (96.0–100.0 %) | – |
 | moby | GBFS | n/a | n/a | 🟢 0 | – | 🟢 100.0 % | n/a |
-| nextbike | GBFS | n/a | n/a | 🔴 123 | – | 🟢 99.9 % (99.0–100.0 %) | n/a |
+| Neuron | MDS | 🟢 13 /min | 🔴 1.00 | 🟢 0 | 🟢 1 h | 🟢 100.0 % | – |
+| nextbike | GBFS | n/a | n/a | 🔴 120 | – | 🟢 99.9 % (99.0–100.0 %) | n/a |
 | Pick_e_bike | GBFS | n/a | n/a | 🟢 0 | – | 🟢 100.0 % | n/a |
 | Pikyrent | GBFS | n/a | n/a | 🔴 10 | – | 🔴 75.0 % | n/a |
 | Pony | MDS | 🔴 1 /min | 🟢 1.44 | 🟢 0 | 🔴 750 h | 🔴 76.0 % | – |
 | Poppy | GBFS | n/a | n/a | 🔴 24 | – | 🔴 95.0 % | n/a |
-| Publibike | GBFS | n/a | n/a | 🔴 57 | 🔴 429 h | 🟢 100.0 % | n/a |
-| RideMovi | MDS | 🔴 2 /min | 🔴 0.00 | 🟢 0 | – | 🟢 99.3 % (98.0–100.0 %) | 🟠 54 s (26–94 s) |
-| Ryde | MDS | 🔴 2 /min | 🟢 1.30 (1.27–1.33) | 🔴 10 | 🟢 50 h (13–275 h) | 🟢 99.8 % (99.0–100.0 %) | 🟠 55 s (12–125 s) |
+| Publibike | GBFS | n/a | n/a | 🔴 56 | 🔴 429 h | 🟢 100.0 % | n/a |
+| RideMovi | MDS | 🔴 2 /min | 🔴 0.00 | 🟢 0 | – | 🟢 99.3 % (98.0–100.0 %) | 🟠 56 s (26–99 s) |
+| Ryde | MDS | 🔴 2 /min | 🟢 1.30 (1.27–1.33) | 🔴 10 | 🟢 50 h (13–275 h) | 🟢 99.8 % (99.0–100.0 %) | 🔴 61 s (12–129 s) |
 | Velospot | GBFS | n/a | n/a | 🔴 86 | – | 🟢 100.0 % | n/a |
-| Voi | MDS | 🔴 1 /min (1–2 /min) | 🟢 1.29 (1.00–1.41) | 🟢 0 | 🟠 95 h (1–1775 h) | 🟢 99.8 % (97.0–100.0 %) | 🟠 26 s (13–39 s) |
-| Yego | MDS | 🟠 3 /min | 🟢 1.65 | 🟢 0 | 🟢 27 h | 🔴 76.0 % | – |
-| Zeus | MDS | – | – | 🔴 138 | 🔴 480 h | 🟢 100.0 % | 🔴 146 s |
+| Voi | MDS | 🔴 1 /min (1–2 /min) | 🟢 1.29 (1.00–1.39) | 🟢 0 | 🟠 95 h (1–1775 h) | 🟢 99.8 % (96.0–100.0 %) | 🟠 25 s (12–40 s) |
+| Yego | MDS | 🟠 3 /min | 🟢 1.61 | 🟢 0 | 🟢 27 h | 🔴 75.0 % | – |
+| Zeus | MDS | 🟢 6 /min | – | 🔴 141 | 🔴 480 h | 🟢 100.0 % | 🔴 156 s |
 
 ## No recent data
 
 We do not score the operators in this list. We have no recent measurement for Telemetry, Trip distance and Freshness, so a score would not describe their data.
 
-- Neuron (MDS)
+No operator is in this list at the moment.
 
 ## The indicators
 
